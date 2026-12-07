@@ -79,7 +79,11 @@ function Component({user}) {
 }
 ```
 
+<<<<<<< HEAD
 Side effect React state-ஐ ஏதேனும் external state-உடன் synchronize செய்தால் (அல்லது மாறாக), `useEffect` பயன்படுத்துங்கள்:
+=======
+If the side effect synchronizes React state with some external state (or vice versa), use `useEffect`:
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 ```js
 // ✅ Good: Synchronization in useEffect
