@@ -196,7 +196,11 @@ useEffect(() => {
 }, []);
 ```
 
+<<<<<<< HEAD
 இது தற்போதைய render முடிவதற்கு அனுமதித்து, updates-ஐ flush செய்ய மற்றொரு synchronous render-ஐ schedule செய்யும்.
+=======
+This will allow the current render to finish and schedule another synchronous render to flush the updates.
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 <Pitfall>
 
