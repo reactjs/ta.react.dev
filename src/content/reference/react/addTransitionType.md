@@ -1,8 +1,8 @@
 ---
 title: addTransitionType
-version: canary
 ---
 
+<<<<<<< HEAD
 <Canary>
 
 **`addTransitionType` API தற்போது React-ன் Canary மற்றும் Experimental channels-இல் மட்டுமே கிடைக்கிறது.**
@@ -11,6 +11,8 @@ version: canary
 
 </Canary>
 
+=======
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 <Intro>
 
 ஒரு transition-ன் காரணத்தை குறிப்பிட `addTransitionType` உதவுகிறது.

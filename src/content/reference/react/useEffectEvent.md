@@ -105,7 +105,11 @@ useEffect(() => {
 }, [roomId]);
 ```
 
+<<<<<<< HEAD
 `onConnected` ஒரு <CodeStep step={1}>Effect Event</CodeStep> என்பதால், `muted` மற்றும் `onConnect` Effect dependencies-இல் இல்லை.
+=======
+Since `onConnected` is an <CodeStep step={1}>Effect Event</CodeStep>, `muted` and `onConnected` are not in the Effect dependencies.
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 
 <Pitfall>
 
