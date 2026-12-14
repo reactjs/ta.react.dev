@@ -40,6 +40,7 @@ script: "<script>"
 
 ஆதரிக்கப்படும் பிற props:
 
+<<<<<<< HEAD
 * `async`: ஒரு boolean. Document-ன் மீதமுள்ள பகுதி process ஆகும் வரை script execution-ஐ browser defer செய்ய அனுமதிக்கிறது; performance-க்கான விரும்பத்தக்க behavior இது.
 *  `crossOrigin`: ஒரு string. பயன்படுத்த வேண்டிய [CORS policy](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/crossorigin). இதன் சாத்தியமான values `anonymous` மற்றும் `use-credentials`.
 * `fetchPriority`: ஒரு string. ஒரே நேரத்தில் பல scripts fetch செய்யும்போது அவற்றை priority அடிப்படையில் browser rank செய்ய அனுமதிக்கிறது. `"high"`, `"low"`, அல்லது `"auto"` (default) ஆக இருக்கலாம்.
@@ -48,6 +49,16 @@ script: "<script>"
 * `nonce`: ஒரு string. Strict Content Security Policy பயன்படுத்தும்போது resource-ஐ அனுமதிக்க cryptographic [nonce](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce).
 * `referrer`: ஒரு string. Script மற்றும் அந்த script பின்னர் fetch செய்யும் resources-ஐ fetch செய்யும்போது [எந்த Referer header அனுப்ப வேண்டும்](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#referrerpolicy) என்பதைச் சொல்கிறது.
 * `type`: ஒரு string. Script [classic script, ES module, அல்லது import map](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script/type) ஆக உள்ளதா என்பதைச் சொல்கிறது.
+=======
+* `async`: a boolean. Allows the browser to defer execution of the script until the rest of the document has been processed — the preferred behavior for performance.
+*  `crossOrigin`: a string. The [CORS policy](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/crossorigin) to use. Its possible values are `anonymous` and `use-credentials`.
+* `fetchPriority`: a string. Lets the browser rank scripts in priority when fetching multiple scripts at the same time. Can be `"high"`, `"low"`, or `"auto"` (the default).
+* `integrity`: a string. A cryptographic hash of the script, to [verify its authenticity](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity).
+* `noModule`: a boolean. Disables the script in browsers that support ES modules — allowing for a fallback script for browsers that do not.
+* `nonce`: a string. A cryptographic [nonce to allow the resource](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) when using a strict Content Security Policy.
+* `referrerPolicy`: a string. Specifies the [referrer policy](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#referrerpolicy) for fetching the script and any modules it imports.
+* `type`: a string. Says whether the script is a [classic script, ES module, or import map](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script/type).
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 
 Scripts-க்கான React-ன் [சிறப்பு கையாளுதலை](#special-rendering-behavior) disable செய்யும் props:
 
@@ -108,7 +119,13 @@ export default function Page() {
 </SandpackWithHTMLOutput>
 
 <Note>
+<<<<<<< HEAD
 ஒரு script-ஐப் பயன்படுத்த விரும்பும்போது, [preinit](/reference/react-dom/preinit) function-ஐ call செய்வது பயனுள்ளதாக இருக்கலாம். `<script>` component-ஐ மட்டும் render செய்வதைவிட, இந்த function-ஐ call செய்வது browser script-ஐ முன்னதாக fetch செய்யத் தொடங்க அனுமதிக்கலாம்; உதாரணமாக [HTTP Early Hints response](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/103) அனுப்புவதன் மூலம்.
+=======
+When you want to use a script, it can be beneficial to call the [preinit](/reference/react-dom/preinit) function. Calling this function may allow the browser to start fetching the script earlier than if you just render a `<script>` component, for example by sending an [HTTP Early Hints response](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/103).
+
+If you need to set a `referrerPolicy`, skip `preinit` for that script. An earlier `preinit` call for the same URL can start fetching the script without the policy set on `<script>`.
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 </Note>
 
 ### Inline script-ஐ render செய்தல் {/*rendering-an-inline-script*/}
